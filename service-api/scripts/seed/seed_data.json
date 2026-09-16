@@ -1,4 +1,12 @@
 {
+  "users": [
+    {
+      "user_phone": "13800000000",
+      "user_id": "310107000000000000",
+      "user_hashed_password": "$argon2id$v=19$m=65536,t=3,p=4$KZ/SrCuQhzGpny6w+Bg83A$QAJZNDD7Zoc+pkH+AIXVdbh6HEZBksR3zuz5DSafENk",
+      "is_admin": true
+    }
+  ],
   "launderingbacktitles": [
     {
       "question_code": 1,
