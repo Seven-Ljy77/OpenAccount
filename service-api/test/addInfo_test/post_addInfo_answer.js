@@ -1,14 +1,15 @@
 import { base_url } from "../main.js"
+import { readAccessToken } from "../utils/token_file.js";
 
 async function post_addInfo_answer() {
     try {
         const response = await fetch(base_url + "/api/addInfo/answer" , {
             method : "POST",
             headers : {
-                "content-type" : "application/json"
+                "content-type" : "application/json",
+                "Authorization" : "Bearer " + readAccessToken()
             },
             body : JSON.stringify({
-                "uid" : 1,
                 "name" : "刘嘉逸",
                 "idCardNumber" : "310107200701114916",
                 "idCardAddress" : "上海市长宁区茅台路690弄26号604室",
